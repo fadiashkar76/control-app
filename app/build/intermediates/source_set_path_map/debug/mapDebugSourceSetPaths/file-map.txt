@@ -1,0 +1,49 @@
+com.example.robotcontrolapp-activity-compose-1.7.2-0 C:\Users\fadia\.gradle\caches\8.13\transforms\000fcffaaec583d0da0994e998c76ac3\transformed\activity-compose-1.7.2\res
+com.example.robotcontrolapp-core-1.12.0-1 C:\Users\fadia\.gradle\caches\8.13\transforms\03e07159fe96e260c5a5b00f84e4c328\transformed\core-1.12.0\res
+com.example.robotcontrolapp-material-icons-core-release-2 C:\Users\fadia\.gradle\caches\8.13\transforms\04655c352391d21e3a4b702fe69bde2d\transformed\material-icons-core-release\res
+com.example.robotcontrolapp-animation-release-3 C:\Users\fadia\.gradle\caches\8.13\transforms\07fd8ae694fcb76b91b7aa877749c1e1\transformed\animation-release\res
+com.example.robotcontrolapp-runtime-saveable-release-4 C:\Users\fadia\.gradle\caches\8.13\transforms\088c12e253db45d1abb304530b6d802d\transformed\runtime-saveable-release\res
+com.example.robotcontrolapp-navigation-compose-2.7.0-5 C:\Users\fadia\.gradle\caches\8.13\transforms\0a0eb9fc752682e4c2ff325e23b03076\transformed\navigation-compose-2.7.0\res
+com.example.robotcontrolapp-ui-text-release-6 C:\Users\fadia\.gradle\caches\8.13\transforms\0e74f6c2b0f688aac72fe282c7aeada3\transformed\ui-text-release\res
+com.example.robotcontrolapp-savedstate-1.2.1-7 C:\Users\fadia\.gradle\caches\8.13\transforms\0f3b610851cce04d9fb7b5e29643bdf2\transformed\savedstate-1.2.1\res
+com.example.robotcontrolapp-material-ripple-release-8 C:\Users\fadia\.gradle\caches\8.13\transforms\1656740a8e2b2f5ced927934aee99383\transformed\material-ripple-release\res
+com.example.robotcontrolapp-lifecycle-viewmodel-savedstate-2.6.1-9 C:\Users\fadia\.gradle\caches\8.13\transforms\171fa0383890213bd8328528d8c28f76\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.robotcontrolapp-ui-util-release-10 C:\Users\fadia\.gradle\caches\8.13\transforms\201b4b55b90c52997574e410ae6790bb\transformed\ui-util-release\res
+com.example.robotcontrolapp-profileinstaller-1.3.0-11 C:\Users\fadia\.gradle\caches\8.13\transforms\3164677fc16689e814968acf8e2573aa\transformed\profileinstaller-1.3.0\res
+com.example.robotcontrolapp-activity-ktx-1.7.2-12 C:\Users\fadia\.gradle\caches\8.13\transforms\33d8b7ef1f0e1f7def91158b1033050f\transformed\activity-ktx-1.7.2\res
+com.example.robotcontrolapp-lifecycle-viewmodel-2.6.1-13 C:\Users\fadia\.gradle\caches\8.13\transforms\4817e2053d3c059a193a1a0312ad5cfa\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.robotcontrolapp-lifecycle-livedata-core-2.6.1-14 C:\Users\fadia\.gradle\caches\8.13\transforms\48890821e001fa7bb1d4664edab0d144\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.robotcontrolapp-ui-geometry-release-15 C:\Users\fadia\.gradle\caches\8.13\transforms\4c32b53f827e0c9c876cd98c0eb0b1c2\transformed\ui-geometry-release\res
+com.example.robotcontrolapp-lifecycle-viewmodel-compose-2.6.1-16 C:\Users\fadia\.gradle\caches\8.13\transforms\4d39f14bdcb1b251831e5bbb5b5e36c0\transformed\lifecycle-viewmodel-compose-2.6.1\res
+com.example.robotcontrolapp-activity-1.7.2-17 C:\Users\fadia\.gradle\caches\8.13\transforms\519cb9ae5b38354be647b78babb04aa0\transformed\activity-1.7.2\res
+com.example.robotcontrolapp-material3-release-18 C:\Users\fadia\.gradle\caches\8.13\transforms\622e1b81f26713d06c7e0dac4050c6f5\transformed\material3-release\res
+com.example.robotcontrolapp-navigation-common-ktx-2.7.0-19 C:\Users\fadia\.gradle\caches\8.13\transforms\656170fa48eb1af0365e8f87341cf82c\transformed\navigation-common-ktx-2.7.0\res
+com.example.robotcontrolapp-annotation-experimental-1.4.0-20 C:\Users\fadia\.gradle\caches\8.13\transforms\6a607adaab77ed881601750d85095ba4\transformed\annotation-experimental-1.4.0\res
+com.example.robotcontrolapp-ui-graphics-release-21 C:\Users\fadia\.gradle\caches\8.13\transforms\7e8f62e3f63d46bac5dc7b6fd8170afb\transformed\ui-graphics-release\res
+com.example.robotcontrolapp-foundation-layout-release-22 C:\Users\fadia\.gradle\caches\8.13\transforms\82e3cbcfbd1679f091dfa58c68161bc1\transformed\foundation-layout-release\res
+com.example.robotcontrolapp-ui-unit-release-23 C:\Users\fadia\.gradle\caches\8.13\transforms\98dc02dbf0116e4422325d79d9caf5c8\transformed\ui-unit-release\res
+com.example.robotcontrolapp-runtime-release-24 C:\Users\fadia\.gradle\caches\8.13\transforms\9bca49490d5b1d5709f80e780380e96e\transformed\runtime-release\res
+com.example.robotcontrolapp-ui-tooling-preview-release-25 C:\Users\fadia\.gradle\caches\8.13\transforms\9f56acbf690fb75c3ebb46eb0fdec4f2\transformed\ui-tooling-preview-release\res
+com.example.robotcontrolapp-startup-runtime-1.1.1-26 C:\Users\fadia\.gradle\caches\8.13\transforms\a39eeb64211c4888b70eb926fd79877c\transformed\startup-runtime-1.1.1\res
+com.example.robotcontrolapp-navigation-runtime-2.7.0-27 C:\Users\fadia\.gradle\caches\8.13\transforms\aec6d3204c3b9e6368dae023306d799f\transformed\navigation-runtime-2.7.0\res
+com.example.robotcontrolapp-navigation-runtime-ktx-2.7.0-28 C:\Users\fadia\.gradle\caches\8.13\transforms\b403d35f1aeb59653afe7a0e2b3d96ae\transformed\navigation-runtime-ktx-2.7.0\res
+com.example.robotcontrolapp-core-runtime-2.2.0-29 C:\Users\fadia\.gradle\caches\8.13\transforms\ba1f7d9b93e51e783c7cf52dabc8edcb\transformed\core-runtime-2.2.0\res
+com.example.robotcontrolapp-lifecycle-runtime-ktx-2.6.1-30 C:\Users\fadia\.gradle\caches\8.13\transforms\bbf6757e04db1c4fe39cc4091c2195a2\transformed\lifecycle-runtime-ktx-2.6.1\res
+com.example.robotcontrolapp-animation-core-release-31 C:\Users\fadia\.gradle\caches\8.13\transforms\c37fb01002d17a9b4aa7003392c90e10\transformed\animation-core-release\res
+com.example.robotcontrolapp-savedstate-ktx-1.2.1-32 C:\Users\fadia\.gradle\caches\8.13\transforms\c9263203ca5d99c6dfed08673a615004\transformed\savedstate-ktx-1.2.1\res
+com.example.robotcontrolapp-lifecycle-viewmodel-ktx-2.6.1-33 C:\Users\fadia\.gradle\caches\8.13\transforms\d433b16d0203b77868fa136ff985d234\transformed\lifecycle-viewmodel-ktx-2.6.1\res
+com.example.robotcontrolapp-lifecycle-process-2.6.1-34 C:\Users\fadia\.gradle\caches\8.13\transforms\d5b98c785feb4c8433167c1262ecebe8\transformed\lifecycle-process-2.6.1\res
+com.example.robotcontrolapp-lifecycle-runtime-2.6.1-35 C:\Users\fadia\.gradle\caches\8.13\transforms\d870660e0db523b673036031602666b6\transformed\lifecycle-runtime-2.6.1\res
+com.example.robotcontrolapp-customview-poolingcontainer-1.0.0-36 C:\Users\fadia\.gradle\caches\8.13\transforms\de9a7a36aa8c488455bb6350579515db\transformed\customview-poolingcontainer-1.0.0\res
+com.example.robotcontrolapp-ui-release-37 C:\Users\fadia\.gradle\caches\8.13\transforms\e25a4cd1564ab07e1e2a1b57fa124194\transformed\ui-release\res
+com.example.robotcontrolapp-foundation-release-38 C:\Users\fadia\.gradle\caches\8.13\transforms\e5d6756d1f08bc035ea89c682be12059\transformed\foundation-release\res
+com.example.robotcontrolapp-navigation-common-2.7.0-39 C:\Users\fadia\.gradle\caches\8.13\transforms\e6a96354f380f0773f4f432c863ebd60\transformed\navigation-common-2.7.0\res
+com.example.robotcontrolapp-material-icons-extended-release-40 C:\Users\fadia\.gradle\caches\8.13\transforms\e8484ca4d96221f0be55549f6bd50f62\transformed\material-icons-extended-release\res
+com.example.robotcontrolapp-core-ktx-1.12.0-41 C:\Users\fadia\.gradle\caches\8.13\transforms\f37b15c6e2d14023bfd9d01ae1d647ff\transformed\core-ktx-1.12.0\res
+com.example.robotcontrolapp-emoji2-1.3.0-42 C:\Users\fadia\.gradle\caches\8.13\transforms\fb2acc990bdd829cb971e0534a95cf29\transformed\emoji2-1.3.0\res
+com.example.robotcontrolapp-resValues-43 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\build\generated\res\resValues\debug
+com.example.robotcontrolapp-packageDebugResources-44 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.robotcontrolapp-packageDebugResources-45 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.robotcontrolapp-debug-46 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.robotcontrolapp-debug-47 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\src\debug\res
+com.example.robotcontrolapp-main-48 C:\Users\fadia\OneDrive\Desktop\SPIN\Robot Control Mobile App\app\src\main\res

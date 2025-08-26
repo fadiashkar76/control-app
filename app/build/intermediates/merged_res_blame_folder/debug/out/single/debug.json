@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_chart_placeholder.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/chart_placeholder.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_camera_feed_placeholder.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/camera_feed_placeholder.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_live_camera_placeholder.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/live_camera_placeholder.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_location_indicator.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/location_indicator.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_map_placeholder.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/map_placeholder.xml"
+    },
+    {
+        "merged": "com.example.robotcontrolapp-merged_res-51:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.robotcontrolapp-main-53:/drawable/ic_launcher_background.xml"
+    }
+]

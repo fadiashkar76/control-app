@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Robot Control App</string>
+    <string name="loading">Wird geladen...</string>
+    <string name="main_menu">Hauptmenü</string>
+    <string name="manual_control">Manuelle Steuerung</string>
+    <string name="autonomous_target_mode">Autonomer Zielmodus</string>
+    <string name="live_camera">Live-Kamera</string>
+    <string name="statistics">Statistik</string>
+    <string name="connection_status">Verbindungsstatus</string>
+    <string name="battery_usage">Akkuverbrauch</string>
+    <string name="distance">Distanz</string>
+    <string name="operation_time">Betriebszeit</string>
+    <string name="connection_type">Verbindungstyp</string>
+    <string name="status">Status</string>
+    <string name="connected">Verbunden</string>
+    <string name="not_connected">Keine Verbindung</string>
+
+    <string name="bluetooth">Bluetooth</string>
+    <string name="wifi">WLAN/Wi-Fi</string>
+    <string name="verfuegbare">Kein Livevideo verfügbar</string>
+    <string name="usb">USB</string>
+    <string name="search">Suchen…</string>
+</resources>
